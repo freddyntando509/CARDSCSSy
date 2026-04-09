@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(196, 229, 241);
+}
+
+.services{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services h1{
+    color: #0b3668;
+    padding-bottom: 30px;
+
+}
+
+.services-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.services-card{
+    background-color: rgb(179, 231, 229);
+    width: 247px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgb(81, 79, 218);
+    transform: transform 0.5s;
+}
+
+.services-card:hover{
+    transform: translate(-10px);
+}
+
+.services-card h2{
+    color: rgb(46, 91, 143);
+}
+
+.services-card p{
+    font-size: 12px;
+    color: rgb(0, 0, 0);
+}
